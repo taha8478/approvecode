@@ -1,0 +1,9 @@
+# What goes into the source distribution (sdist) besides the package itself.
+include README.md README.fa.md LICENSE CHANGELOG.md SECURITY.md CONTRIBUTING.md
+include .env.example .approvecode.toml.example requirements.txt setup.bat run_agent.bat
+recursive-include docs *.md *.gif
+recursive-include scripts *.py
+graft tests
+global-exclude __pycache__ *.py[cod] .DS_Store
+graft .github
+include .gitignore .gitattributes .pre-commit-config.yaml
